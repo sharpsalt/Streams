@@ -25,7 +25,7 @@ readableStream.on('error',(chunk)=>{
 
 const file=fs.createWriteStream('./big.file')
 
-for(let i=0;i<=1e6;i++){
+for(let i=0;i<=100;i++){
     file.write(`amet, consectetur adipiscing elit, sed do eiusmod tempor incididunt ut
 labore et dolore magna aliqua. 1000: lorem ipsum dolor sit amet,
 consectetur adipiscing elit, sed do eiusmod tempor incididunt ut labore
